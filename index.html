@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SỐ ĐẶC BIỆT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/svg+xml" href="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/500px-Flag_of_Vietnam.svg.png">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        primary: '#b91c1c', // Đỏ đô
+                        secondary: '#1f2937', // Xám đậm
+                        accent: '#f3f4f6', // Xám nhạt
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f9fafb;
+            color: #111827;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .article-card {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        
+        .article-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-header {
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 4px;
+            background-color: #b91c1c;
+            bottom: -8px;
+            left: 0;
+            border-radius: 2px;
+        }
+
+        .drop-cap::first-letter {
+            float: left;
+            font-size: 3.5rem;
+            line-height: 3rem;
+            padding-top: 4px;
+            padding-right: 8px;
+            padding-left: 3px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: #b91c1c;
+        }
+        
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d1d5db; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #9ca3af; 
+        }
+    </style>
+</head>
+<body class="font-sans">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        
+        <!-- Header -->
+        <header class="mb-12 text-center border-b pb-8">
+            <span class="inline-block py-1 px-3 rounded-full bg-red-100 text-red-800 text-sm font-semibold tracking-wider mb-4 uppercase">
+                Số Đặc Biệt
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-gray-900 leading-tight mb-4">
+                Những Mẩu Chuyện Về Tư Tưởng,<br class="hidden md:block"> Đạo Đức, Phong Cách Hồ Chí Minh
+            </h1>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Left Column (Main Stories) -->
+            <div class="lg:col-span-8 space-y-8">
+                
+                <!-- Featured Article 1 -->
+                <article class="article-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 flex flex-col md:flex-row">
+                    <div class="md:w-2/5">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Ho_Chi_Minh_-_1946_Portrait.jpg/960px-Ho_Chi_Minh_-_1946_Portrait.jpg" alt="Bác Hồ làm việc" class="w-full h-64 md:h-full object-cover">
+                    </div>
+                    <div class="p-6 md:w-3/5 flex flex-col justify-center">
+                        <span class="text-primary font-bold text-sm uppercase tracking-wider mb-2">Câu Chuyện 1</span>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3 hover:text-primary transition-colors">Bác Hồ – Giản Dị và Tiết Kiệm</h3>
+                        <p class="text-gray-700 leading-relaxed text-justify line-clamp-4 md:line-clamp-none">
+                            Bà Nguyễn Thị Liên, nguyên là cán bộ Văn phòng Phủ Chủ tịch, kể rằng quần áo, chăn màn của Bác Hồ thường được vá đi vá lại nhiều lần mới thay. Có lần Bác đi công tác về mệt, mọi người định nấu cháo mời, nhưng Bác dặn hãy nấu bằng cơm nguội để vừa nhanh chín vừa tiết kiệm, không lãng phí thức ăn. Cuộc sống giản dị và đức tính tiết kiệm của Bác là tấm gương sáng cho mọi người noi theo.
+                        </p>
+                        <p class="text-xs text-gray-400 mt-4 italic">Ảnh: Bác Hồ làm việc tại Bắc Bộ Phủ, 1946</p>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <a href="https://thtanhungq7.hcm.edu.vn/khong-gian-van-hoa-ho-chi-minh/ke-chuyen-ve-bac-ho-120-mau-chuyen-ve-bac-ngan-hay-va-y-nghia-nhat/ctmb/130916/1120860" class="inline-flex items-center text-sm font-medium text-primary hover:text-red-800 transition-colors">
+                                Xem nguồn
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Featured Article 2 -->
+                <article class="article-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 flex flex-col md:flex-row-reverse">
+                    <div class="md:w-2/5">
+                        <img src="https://damrong.lamdong.dcs.vn/Portals/9/media/newsimage/1/0/-/10-03.jpg" alt="Bác Hồ với các cháu thiếu nhi" class="w-full h-64 md:h-full object-cover">
+                    </div>
+                    <div class="p-6 md:w-3/5 flex flex-col justify-center">
+                        <span class="text-primary font-bold text-sm uppercase tracking-wider mb-2">Câu Chuyện 2</span>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3 hover:text-primary transition-colors">Ba Chiếc Ba Lô – Bài Học Về Sự Công Bằng</h3>
+                        <p class="text-gray-700 leading-relaxed text-justify">
+                            Trong một chuyến công tác ở Việt Bắc, Bác Hồ cùng hai đồng chí mang ba lô. Thấy mọi người cố tình chia đồ nhẹ hơn cho mình, Bác đã kiểm tra và yêu cầu chia lại thật đều. Bác nhắc nhở rằng ai cũng phải lao động như nhau, không nên để người khác gánh phần nặng thay mình. Câu chuyện thể hiện tinh thần công bằng, bình đẳng và trách nhiệm của Bác.
+                        </p>
+                        <p class="text-xs text-gray-400 mt-4 italic">Ảnh: Bác Hồ vui vầy bên các cháu thiếu nhi</p>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <a href="https://thtanhungq7.hcm.edu.vn/khong-gian-van-hoa-ho-chi-minh/ke-chuyen-ve-bac-ho-120-mau-chuyen-ve-bac-ngan-hay-va-y-nghia-nhat/ctmb/130916/1120860" class="inline-flex items-center text-sm font-medium text-primary hover:text-red-800 transition-colors">
+                                Xem nguồn
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Two Column Sub-Articles -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                    <!-- Xã Luận -->
+                    <article class="bg-accent p-6 rounded-xl border-l-4 border-primary">
+                        <h2 class="text-xl font-serif font-bold text-gray-900 mb-2">Xã Luận: Đạo Đức Cách Mạng 12-1958</h2>
+                        <div class="text-gray-700 leading-relaxed text-sm space-y-3 drop-cap">
+                            <p>Không phải chỉ ở tại nhà trường, có lên lớp, mới học tập, tu dưỡng, rèn luyện và tự cải tạo được. Trong mọi hoạt động cách mạng, chúng ta đều có thể và đều phải học tập, tự cải tạo.</p>
+                            <p>Có đạo đức cách mạng thì khi gặp khó khăn, gian khổ, thất bại, cũng không sợ sệt, rụt rè, lùi bước. Vì lợi ích chung của Đảng, của cách mạng... mà không ngần ngại hy sinh tất cả lợi ích riêng.</p>
+                            <p>Trong Đảng ta, các đồng chí Trần Phú, Ngô Gia Tự, Lê Hồng Phong... đã vì dân, vì Đảng mà oanh liệt hy sinh, đã nêu gương chói lọi của đạo đức cách mạng chí công vô tư.</p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-gray-300">
+                            <a href="https://sonoivu.hochiminhcity.gov.vn/documents/20197/109501/Dao+Duc+Cach+Mang.pdf/b484de0a-6e38-4bdc-bed7-e694a5e73710" class="inline-flex items-center text-sm font-medium text-primary hover:text-red-800 transition-colors">
+                                Xem nguồn
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Story 3 -->
+                    <article class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between">
+                        <div>
+                            <span class="text-primary font-bold text-sm uppercase tracking-wider mb-2 block">Câu Chuyện 3</span>
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">Bác Hồ Trả Lại Quà Tặng</h3>
+                            <p class="text-gray-700 leading-relaxed text-sm text-justify">
+                                Vào một dịp Tết, một cơ quan gửi biếu Bác Hồ một con gà trống đẹp để bày tỏ lòng kính trọng. Bác cảm ơn nhưng kiên quyết từ chối nhận quà và yêu cầu gửi trả. Bác nhắn rằng người giữ chức vụ không nên nhận quà từ cơ quan nhà nước để bảo đảm sự liêm khiết, công bằng và tránh mọi biểu hiện lợi dụng chức quyền.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <a href="https://tinhdoan.caobang.gov.vn/index.php/laws/detail/Tai-lieu-sinh-hoat-chi-doan-thang-11-2024-234/?download=1&id=0" class="inline-flex items-center text-sm font-medium text-primary hover:text-red-800 transition-colors">
+                                Xem nguồn
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                
+                 <!-- Theo Báo Nhân Dân Blockquote -->
+                <article class="bg-gray-900 text-white p-8 rounded-xl relative overflow-hidden mt-8">
+                    <div class="absolute top-0 right-0 opacity-10">
+                         <svg width="120" height="120" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M14.017 21L16.44 14.977H11.754V3H21V10.222L17.766 21H14.017ZM3.264 21L5.688 14.977H1V3H10.246V10.222L7.011 21H3.264Z"/></svg>
+                    </div>
+                    <p class="text-primary font-bold mb-2 uppercase text-sm tracking-wider z-10 relative">Theo báo Nhân Dân</p>
+                    <div class="space-y-4 z-10 relative">
+                        <p class="text-lg leading-relaxed font-medium">
+                            Bác Hồ khẳng định muốn được nhân dân tin yêu, cán bộ phải gương mẫu thực hành CẦN, KIỆM, LIÊM, CHÍNH, trong thời kỳ kháng chiến, mỗi phút, mỗi đồng tiền, mỗi hạt gạo đều rất quý, vì vậy phải siêng năng lao động và tiết kiệm, tránh mọi lãng phí.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed">
+                            Bác nhấn mạnh rằng CẦN sinh KIỆM, CẦN và TẠO nên LIÊM CHÍNH. Người phê phán lối sống xa hoa, hình thức của một số cán bộ và khẳng định uy tín đến từ đạo đức, năng lực chứ không phải vẻ bề ngoài. Vì vậy, cán bộ phải sống giản dị, trong sạch, xứng đáng với lòng tin của nhân dân.
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-gray-700 z-10 relative">
+                            <a href="https://nhandan.vn/can-bo-va-doi-song-moi-post442877.html" class="inline-flex items-center text-sm font-medium text-red-400 hover:text-red-300 transition-colors">
+                                Xem nguồn
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Right Column (Sidebar) -->
+            <aside class="lg:col-span-4 space-y-8">
+                
+                <!-- Poem Section -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+                    <h3 class="section-header text-xl font-bold text-gray-900 mb-6 uppercase tracking-wider">Góc Thơ Ca</h3>
+                    <div class="text-center">
+                        <h4 class="font-serif font-bold text-lg mb-4 text-gray-800">Sáng Tháng Năm</h4>
+                        <div class="text-gray-600 italic space-y-4 text-sm leading-relaxed">
+                            <p>
+                                Bác Hồ đó, chiếc áo nâu giản dị<br>
+                                Màu quê hương bền bỉ đậm đà<br>
+                                Ta bên Người, người tỏa sáng trong ta<br>
+                                Ta bỗng lớn ở bên Người một chút...
+                            </p>
+                            <p>
+                                Bác Hồ đó, ung dung châm lửa hút<br>
+                                Trán mênh mông, thanh thản một vùng trời.<br>
+                                Không gì vui bằng mắt Bác Hồ cười<br>
+                                Quên tuổi già, tươi mãi tuổi đôi mươi<br>
+                                Người rực rỡ một mặt trời cách mạng<br>
+                                Mà đế quốc là loài dơi hốt hoảng<br>
+                                Đêm tàn bay chấp chới dưới chân Người.
+                            </p>
+                        </div>
+                        <p class="text-right text-gray-900 font-medium mt-4">— Tố Hữu —</p>
+
+                    </div>
+                </div>
+
+                <!-- Quiz Section -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+                    <h3 class="section-header text-xl font-bold text-gray-900 mb-6 uppercase tracking-wider">Đố Vui</h3>
+                    <ul class="space-y-6">
+                        <li class="pb-4 border-b border-gray-100 last:border-0 last:pb-0">
+                            <span class="inline-block bg-gray-100 text-gray-800 text-xs font-bold px-2 py-1 rounded mb-2">1. Về công lao vĩ đại</span>
+                            <p class="text-gray-700 italic text-sm">
+                                "Đố ai đếm được lá rừng,<br>
+                                Đố ai đếm được mấy tầng trời cao.<br>
+                                Đố ai đếm đủ vì sao,<br>
+                                Đố ai đếm được công lao Bác Hồ."
+                            </p>
+                        </li>
+                        <li class="pb-4 border-b border-gray-100 last:border-0 last:pb-0">
+                             <span class="inline-block bg-gray-100 text-gray-800 text-xs font-bold px-2 py-1 rounded mb-2">2. Về 4 đức tính</span>
+                            <p class="text-gray-700 italic text-sm">
+                                "Trời có bốn mùa: Xuân, Hạ, Thu, Đông,<br>
+                                Đất có bốn phương: Đông, Tây, Nam, Bắc,<br>
+                                Người có bốn đức: Cần, Kiệm, Liêm, Chính.<br>
+                                Thiếu một mùa thì trời không thành xuân,<br>
+                                Thiếu một phương thì đất không thành hướng,<br>
+                                Thiếu một đức thì người không thành người."
+                            </p>
+                        </li>
+                         <li>
+                            <span class="inline-block bg-gray-100 text-gray-800 text-xs font-bold px-2 py-1 rounded mb-2">3. Về sự trong sáng</span>
+                            <p class="text-gray-700 italic text-sm">
+                                "Đố ai quét sạch lá rừng,<br>
+                                Để xem muôn thú vui mừng ra sao.<br>
+                                Đố ai đếm được vì sao,<br>
+                                Đố ai đếm nỗi công lao Bác Hồ."
+                            </p>
+                        </li>
+                    </ul>
+
+                </div>
+                
+                <!-- Media Section -->
+                <div class="space-y-4">
+                    <div class="rounded-xl overflow-hidden shadow-sm group">
+                         <img src="http://thquyky.dinhhoa.edu.vn/upload/50996/fck/files/002(1).jpg" alt="Bác Hồ với thiếu nhi" class="w-full h-auto transition-transform duration-300 group-hover:scale-105">
+                         <p class="text-xs text-gray-500 mt-2 text-center">Bác Hồ luôn dành tình yêu thương cho các cháu thiếu nhi</p>
+                    </div>
+                     <div class="rounded-xl overflow-hidden shadow-sm group">
+                       <iframe class="w-full h-auto transition-transform duration-300 group-hover:scale-105" width="951" height="535" src="https://www.youtube-nocookie.com/embed/ycbkLF_TV7g" title="Sáng mãi tên Người - Hồ Chí Minh | ST Bùi Anh Tôn | Biểu diễn: Huỳnh Lợi" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <p class="text-xs text-gray-500 mt-2 text-center">Bài hát: Sáng mãi tên Người - Hồ Chí Minh</p>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+
+        <footer class="mt-16 pt-8 border-t border-gray-200 text-center text-sm text-gray-400">
+            &copy; moimoimoi
+        </footer>
+
+    </div>
+
+</body>
+</html>
